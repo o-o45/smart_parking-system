@@ -1,0 +1,4 @@
+/* 引入 Tailwind 的基础样式、组件样式和工具类样式 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
